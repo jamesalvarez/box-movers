@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Box Movers</title>
+  <style>
+    html { background: #262019; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 24px 16px 48px;
+      box-sizing: border-box;
+      background:
+        radial-gradient(80% 60% at 50% 0%, rgba(232, 87, 31, .18), transparent 70%),
+        repeating-linear-gradient(135deg, #2b241f 0 14px, #262019 14px 28px);
+      font-family: 'Bricolage Grotesque', 'Franklin Gothic Medium', sans-serif;
+      color: #f6f0e1;
+    }
+    .how {
+      max-width: 920px;
+      margin: 16px auto 0;
+      font-size: 14px;
+      line-height: 1.5;
+      opacity: .85;
+    }
+    .how code { background: rgba(246, 240, 225, .12); padding: 1px 4px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <box-movers></box-movers>
+  <p class="how">
+    Arrows or WASD move the mover you're steering. Space swaps between them, Z undoes, R restarts.
+    On a phone, swipe on the board or use the pad. To embed it anywhere, add
+    <code>&lt;script src="box-movers.js"&gt;&lt;/script&gt;</code> and <code>&lt;box-movers&gt;&lt;/box-movers&gt;</code>.
+  </p>
+  <script src="dist/box-movers.js"></script>
+</body>
+</html>
