@@ -1,0 +1,6 @@
+{
+  // Serves the built static site (node tools/build.mjs) on Cloudflare.
+  "name": "box-movers",
+  "compatibility_date": "2026-11-29",
+  "assets": { "directory": "./site" }
+}

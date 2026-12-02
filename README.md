@@ -70,3 +70,7 @@ Map legend: `#` wall, `.` floor, space for outside, `V` van, `A` and `B` the two
 - `node tools/solve.mjs` checks every level is solvable and reports its par. It exits with an error if any level can't be finished. `node tools/solve.mjs --try candidates.json` tests draft maps (a JSON object of name to map rows), and adding `--quick` uses the faster, non-exhaustive search for big rooms. The solver cross-checks its fast rules against `engine.js` before searching.
 
 Two design rules fall out of the mechanics. A box against the far wall can never be pushed away from it. And a piano needs two free cells behind it in the direction you want it to go, so a piano in the second row can never be pushed down.
+
+## Deploying
+
+The game is live at https://box-movers.jamesa333uk.workers.dev, and the embeddable script is at https://box-movers.jamesa333uk.workers.dev/box-movers.js. To redeploy, run `node tools/build.mjs` (which writes the static site to `site/`) and then `npx wrangler deploy`, which uploads `site/` to Cloudflare as set in `wrangler.jsonc`.
